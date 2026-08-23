@@ -4,3 +4,4 @@
 . ./install-stow.sh
 . ./override-keybindings.sh
 . ./override-monitor-conf.sh
+. ./override-inputs.sh

@@ -28,7 +28,18 @@
 -- o.bind("SUPER + H", nil, "voxtype record toggle")
 -- o.bind("SUPER + PERIOD", nil, "omarchy-shell shell toggle omarchy.emojis")
 
--- My bindings:
+-- My setup:
 
-o.bind("SUPER + E", "File manager", "uwsm-app -- nautilus --new-widow")
-o.bind("SUPER + B", "Browser", "exec", "omarchy-launch-editor")
+-- Disable preinstalled app/webapp bindings:
+omarchy_default_bindings = false
+
+-- My bindings:
+o.bind("SUPER + B", "Browser", "exec omarchy-launch-browser")
+o.bind("SUPER + E", "File manager", { omarchy = "nautilus" })
+
+-- Undbing "essential" applications:
+hl.unbind("SUPER + SHIFT + RETURN", "Browser", { omarchy = "browser" })
+hl.unbind("SUPER + SHIFT + F", "File manager", { omarchy = "nautilus" })
+hl.unbind("SUPER + ALT + SHIFT + F", "File manager (cwd)", { omarchy = "nautilus-cwd" })
+hl.unbind("SUPER + SHIFT + B", "Browser", { omarchy = "browser" })
+hl.unbind("SUPER + SHIFT + ALT + B", "Browser (private)", { omarchy = "browser --private" })
