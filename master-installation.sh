@@ -5,3 +5,4 @@
 . ./override-keybindings.sh
 . ./override-monitor-conf.sh
 . ./override-inputs.sh
+. ./override-looknfeel.sh
