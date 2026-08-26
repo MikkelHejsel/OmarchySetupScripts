@@ -6,3 +6,4 @@
 . ./override-monitor-conf.sh
 . ./override-inputs.sh
 . ./override-looknfeel.sh
+. ./override-hyprland.sh

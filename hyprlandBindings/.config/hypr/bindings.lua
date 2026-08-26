@@ -30,9 +30,6 @@
 
 -- My setup:
 
--- Disable preinstalled app/webapp bindings:
-omarchy_default_bindings = false
-
 -- My bindings:
 o.bind("SUPER + B", "Browser", "exec omarchy-launch-browser")
 o.bind("SUPER + E", "File manager", { omarchy = "nautilus" })
